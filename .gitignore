@@ -4,3 +4,4 @@
 composer.lock
 test.php
 .env
+/test-folder/
