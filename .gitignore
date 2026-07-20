@@ -1,0 +1,6 @@
+/vendor/
+/.idea/
+/.phpunit.cache/
+composer.lock
+test.php
+.env
